@@ -34,15 +34,15 @@ The application follows Object-Oriented Programing(OOP) Principles, using
  This System was designed to handle a full order flow from start to finish, including
 -------------------------------------------
 1️⃣1️.👥 Customer Information
-Collects
+Collects⬇️
 
-**Customer name**
+📋Customer name
 ☎️ Phone number
 🚚/🏠 Delivery or pickup
 📍 Delivery address (if applicable)
 --------------------------------------------
 2️⃣ Build Customized Pizzas
-Users can choose:
+Users can choose⬇️
 
 Size (Small, Medium, Large)
 Crust type
@@ -50,14 +50,14 @@ Multiple toppings
 Automatic price calculation
 --------------------------------------------
 3️⃣ 🥤Add Drinks
-Users choose:
+Users choose⬇️
 
 Drink flavor
 Drink size
 Price included in checkout
 --------------------------------------------
 4️⃣ Checkout Summary
-Displays:
+Displays⬇️
 
 ➡️Customer info
 ➡️Pizza summary
@@ -69,7 +69,7 @@ Displays:
 --------------------------------------------
 
 5️⃣ Clear Order (Bonus Feature)
-After checkout, the program asks:
+After checkout, the program asks⬇️
 
 “Would you like to clear the order and start again? (Y/N)”
 If the user selects Y:
