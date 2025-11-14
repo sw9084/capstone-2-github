@@ -1,29 +1,36 @@
-🍕 
 
-#  Pizzalicious – Custom Pizza & Drink Ordering System
 
-###   Capstone Project – Bethlehem Gebremedhen
+                            # **Pizzalicious – Custom Pizza & Drink Ordering System**
+
+ ###   Capstone-2 Project – Bethlehem Gebremedhen
 
 
                 📌 Overview
-
+The goal of this project to simulate  real ordering experience while using clean, organized, and scalable Java code.
 Pizzalicious is a fully interactive console-based application that allows user to build custom pizzas,
-select drinks, enter customer information, and complete a checkout with sutotal, tax, and delivery fee calculations.
+select drinks, enter customer information, and complete a checkout with subtotal, tax, and delivery fee calculations.
 The application follows Object-Oriented Programing(OOP) Principles, using
 
-
 ➡️Classes & Objects
-➡️Encapsulation (private fields, getters/setters)
+     Represents real-World items (Pizza, Order,Drink< Customer)
+➡️Encapsulation
+     Uses private fields with getter/setters to protect data
 ➡️ArrayLists
+     Store multiple pizzas and drinks in the order
 ➡️Methods (static & instance)
+     reusable, organized code for functionality
 ➡️Switch statements
+     handles menu navigation
 ➡️Loops
+     Repeats actions util user Chooses to exist
 ➡️Input validation & error handling
+     Prevent invalid or unexpected user input and ensures smooth user experience without crases
 
 **This project was developed as part of the Java Capstone Assessment.**
 
 
                    🧱 Project Features
+ This System was designed to handle a full order flow from start to finish, including
 
 1️⃣1️.👥 **Customer Information**
 **Collects**
@@ -67,7 +74,7 @@ After checkout, the program asks:
 If the user selects Y:
 ➡️All pizzas and drinks message are cleared
 ➡️A conformation message is show
-➡️User return to the main menue
+➡️User return to the main menu
 
 
 **project Structure** 
@@ -82,17 +89,18 @@ src
         Customer.java
 
 
-**How to Run**
+###    **How to Run**
+
 ➡️ Clone the repository
 ➡️ run main.App.java class
 ➡️ follow on-screen menu instruction
 
 
-Example Menue option 1- Add drink
+Example Menu option 1- Add drink
                      2- Checkout
                      3- Add a Pizza
                      4- Exit
-👩‍💻 **Author**
+👩‍💻 Author
 Bethlehem Gebremedhen
 Java Application Development
 Year Up/Pluralsight Program
