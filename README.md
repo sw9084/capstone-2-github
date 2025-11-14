@@ -2,10 +2,10 @@
                            ╔══════════════════════════════════════════════════════════╗
                            ║# **Pizzalicious – Custom Pizza & Drink Ordering System** ║
                            ╚══════════════════════════════════════════════════════════╝
- ###   Capstone-2 Project – Bethlehem Gebremedhen
+   Capstone-2 Project – Bethlehem Gebremedhen
 ===================================================================================================================
 
-                📌 Overview
+                                      📌 Overview
 The goal of this project to simulate  real ordering experience while using clean, organized, and scalable Java code.
 ====================================================================================================================
 
@@ -78,17 +78,17 @@ If the user selects Y:
 ➡️User return to the main menu
 ----------------------------------------------
 =======================================================================================================================
-                                            **project Structure** 
+                                            project Structure
 =======================================================================================================================
 
-src
-    com.pizzalicious
-        MainApp.java
-        Order.java
-        Pizza.java
-        Drink.java
-        Topping.java
-        Customer.java
+ src╗
+    ╚══com.pizzalicious
+          ╚MainApp.java
+          ╚Order.java
+          ╚Pizza.java
+          ╚Drink.java
+          ╚Topping.java
+          ╚Customer.java
 
 =======================================================================================================================
                                                  How to Run
