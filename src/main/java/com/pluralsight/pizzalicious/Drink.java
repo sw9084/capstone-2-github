@@ -9,10 +9,10 @@ public class Drink {
     public Drink(String flavor, String size) {
         this.flavor = flavor;
         this.size = size;
-        setPrice(size); //⭐set the correct price based on size
+        setPrice(size); //set the correct price based on size
     }
-    // ⭐Sets the price of the drink based on its size.
-    // ⭐uses a switch statement to decide the correct price.
+    // Sets the price of the drink based on its size.
+    // uses a switch statement to decide the correct price.
 
     private void setPrice(String size) {
         switch (size.toLowerCase().trim()) {
@@ -25,7 +25,7 @@ public class Drink {
             case "large":
                 price = 3.00;
                 break;
-            default: //⭐If size is invalid set price to 0 and print a warning
+            default: //If size is invalid set price to 0 and print a warning
                 System.out.println(" Invalid size entered for " + flavor + ". Setting price to $0.00");
                 price = 0.00;
         }
@@ -53,7 +53,7 @@ public class Drink {
         return size + " " + flavor + " - $" + String.format("%.2f", price);
     }
 
-    // ⭐for quick testing, print directly
+    // for quick testing, print directly
 
     public void displayInfo() {
         System.out.println(getDescription());
